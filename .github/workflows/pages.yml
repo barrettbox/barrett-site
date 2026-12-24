@@ -48,7 +48,7 @@ jobs:
           mkdir -p _pages
           # Apps hub owns the Pages root (ASC privacy/support under /apps/…).
           cp -a hub/. _pages/
-          # Product marketing site under /site/ (Astro base=/barrett-site/site).
+          # Product marketing site under /site/ (Astro base=/site).
           mkdir -p _pages/site
           cp -a site/dist/. _pages/site/
           # Avoid shipping hub README as a site page.

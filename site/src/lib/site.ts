@@ -6,20 +6,20 @@
  * When published, set to e.g. https://apps.apple.com/app/id6835719477
  * Swap site: this file only — `AppStoreCta.astro` reads the constant.
  *
- * Hosting: GitHub Pages project site on barrettbox/barrett-site at SITE_ORIGIN.
+ * Hosting: GitHub Pages (barrettbox/barrett-site) at SITE_ORIGIN.
  * Apps hub (ASC Support/Privacy under /apps/passport-pack/) shares the
  * same Pages deploy; this marketing surface is /site/.
  */
 export const APP_STORE_URL = "#";
 export const SUPPORT_EMAIL = "support@passportpack.app";
 /** Canonical origin for the marketing site (includes /site path). */
-export const SITE_ORIGIN = "https://barrettbox.github.io/barrett-site/site";
+export const SITE_ORIGIN = "https://barrettbox.com/site";
 export const APP_NAME = "Passport Pack";
 /** ASC Apple ID — used in docs / future APP_STORE_URL swap */
 export const APP_STORE_ID = "6835719477";
 
 /**
- * Prefix a root-absolute path with Astro `base` (e.g. `/barrett-site/site/`).
+ * Prefix a root-absolute path with Astro `base` (e.g. `/site/`).
  * Pass `"/"` for the marketing home. Always joins with a trailing slash on base.
  */
 export function withBase(path = "/"): string {

@@ -6,11 +6,11 @@ App Store name: Passport Pack · ASC `6835719477` · Bundle `com.andrewbarrett.f
 
 ## Hosting
 
-GitHub Pages project site on **`barrettbox/barrett-site`** (this repo), no custom domain required:
+GitHub Pages from **`barrettbox/barrett-site`** (this repo), at barrettbox.com:
 
-**https://barrettbox.github.io/barrett-site/site/**
+**https://barrettbox.com/site/**
 
-Astro: `site: https://barrettbox.github.io`, `base: /barrett-site/site`.  
+Astro: `site: https://barrettbox.com`, `base: /site`.  
 Deployed with the apps hub via `.github/workflows/pages.yml` (hub at `/`, this site at `/site/`).
 
 ## Pages
@@ -42,7 +42,7 @@ ASC Support/Privacy for Review should use hub URLs under `/apps/passport-pack/`.
 cd site
 npm install
 npm run dev
-# open http://localhost:4321/barrett-site/site/
+# open http://localhost:4321/site/
 ```
 
 ## Build

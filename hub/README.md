@@ -28,19 +28,18 @@ After the first successful run (and Pages source = GitHub Actions):
 
 | Page | URL |
 | --- | --- |
-| Hub home | https://barrettbox.github.io/barrett-site/ |
-| Passport Pack marketing | https://barrettbox.github.io/barrett-site/site/ |
-| Passport Pack (hub card) | https://barrettbox.github.io/barrett-site/apps/passport-pack/ |
-| Privacy (ASC) | https://barrettbox.github.io/barrett-site/apps/passport-pack/privacy/ |
-| Support (ASC) | https://barrettbox.github.io/barrett-site/apps/passport-pack/support/ |
+| Hub home | https://barrettbox.com/ |
+| Passport Pack marketing | https://barrettbox.com/site/ |
+| Passport Pack (hub card) | https://barrettbox.com/apps/passport-pack/ |
+| Privacy (ASC) | https://barrettbox.com/apps/passport-pack/privacy/ |
+| Support (ASC) | https://barrettbox.com/apps/passport-pack/support/ |
 
 ### One-time repo setting
 
 GitHub → **barrett-site** → Settings → Pages → Source: **GitHub Actions**  
 (already enabled for this repo; workflow also sets `enablement: true`).
 
-### Later: custom domain / user site
+### Domain
 
-Add a CNAME (or rename to `barrettbox.github.io`) and drop the `/barrett-site`
-path prefix from ASC URLs. Marketing Astro `base` would also need to change
-(or move to apex).
+The domain, barrettbox.com, is set under Settings → Pages. GitHub redirects the old
+`barrettbox.github.io/barrett-site/…` addresses to it.
