@@ -41,7 +41,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:56px;padding-top:12px
 
 <h2>What our server receives</h2>
 <p>To save a link, the app usually sends its address to our server, which downloads the page and returns the article. This includes links in posts you save. Our server keeps the text of a public page it has read for up to one hour, so that it doesn’t have to fetch it again. This copy is in memory only, is lost when the server restarts, and is not linked to you.</p>
-<p>So that we can find and fix pages that fail, the server keeps a list of page addresses and titles, and whether each one worked, for up to 30 days. Anything after a “?” or “#” in the address is left out. The list doesn’t say who asked. Technical logs, with the site’s name or that shortened address, are kept for about 7 days.</p>
+<p>So that we can find and fix pages that fail, the server keeps technical logs for about 7 days. For each page it is asked for, they note the site’s name, whether it worked, how long it took and how many words were found. If the page failed or came out badly, they also note its address, without anything after a “?” or “#”. The logs don’t say who asked. The server also keeps a temporary list of page addresses and titles. It is erased every time the server restarts and never goes back more than 7 days.</p>
 <p>Like any website, the server sees your internet address. We don’t save it. Our hosting company, <a href="https://render.com/privacy">Render</a>, also handles it to run and protect the service.</p>
 
 <h2>X</h2>
@@ -70,7 +70,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:56px;padding-top:12px
 <p>There are none. The app is free.</p>
 
 <h2>Your choices</h2>
-<p>Deleting the app deletes your library. You can ask what we hold or ask us to delete it, but the server’s list has nothing that says which entries are yours; they go by themselves within 30 days.</p>
+<p>Deleting the app deletes your library. You can ask what we hold or ask us to delete it, but nothing in the server’s logs or list says which entries are yours; they go by themselves within about 7 days.</p>
 
 <h2>Children</h2>
 <p>Birdbrain isn’t aimed at children under 13, and we don’t knowingly collect information from them.</p>
